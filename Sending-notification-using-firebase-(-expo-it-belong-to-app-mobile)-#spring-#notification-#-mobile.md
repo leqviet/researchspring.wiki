@@ -1,3 +1,6 @@
+https://stackoverflow.com/questions/43522353/send-firebase-notification-using-java-not-fcm-console
+https://www.quora.com/How-do-you-send-a-push-notification-with-Firebase-in-Java
+
 Bước chính
 I/ Tạo app trên firebase.
 II/ Lấy sercret key and đăng kí device token cho thiết bị.
